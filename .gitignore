@@ -1,0 +1,15 @@
+signing.jks
+*.apk
+build/
+.gradle/
+.idea/
+local.properties
+*.idsig
+*.jks
+*.keystore
+*.p12
+.env*
+.vercel/
+node_modules/
+*.mp4
+*.h264
